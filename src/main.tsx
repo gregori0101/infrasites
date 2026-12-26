@@ -1,5 +1,4 @@
-import { createRoot } from "react-dom/client";
-import App from "./App.tsx";
-import "./index.css";
+import { redirectToConsole } from "./lib/platformRedirect";
 
-createRoot(document.getElementById("root")!).render(<App />);
+// Redirect before mounting the app or starting any authentication/data requests.
+redirectToConsole(window.location);

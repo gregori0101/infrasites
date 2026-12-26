@@ -1,4 +1,5 @@
 # Architecture rules
+- Redirect every entry to the external console before mounting React or auth/data providers; never forward platform URL parameters, so navigation works without Cloud and does not leak URL data.
 - Keep sitewide noindex in the static HTML head and permit crawling in robots.txt so search engines can discover removal directives on all SPA routes.
 - Validate every applicable checklist step and cabinet before submission; progress percentages are not a substitute for required-field validation.
 - Removing a photo from a form only removes its draft reference; never delete shared storage evidence before a report edit is committed.
